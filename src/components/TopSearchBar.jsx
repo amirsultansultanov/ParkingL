@@ -205,6 +205,8 @@ export default function TopSearchBar({
           <div className="search-input-wrap">
             <Search size={18} className="search-input-icon" aria-hidden="true" />
             <input
+              id="parking-search-input"
+              name="search"
               type="text"
               className="search-input"
               value={query}

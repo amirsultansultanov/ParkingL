@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1] - 2026-12-01
+
+### Fixed
+- Switched Leaflet tile layer to free OpenStreetMap tiles (`tile.openstreetmap.org`) with light CSS styling to avoid CartoDB's `API KEY REQUIRED` watermark.
+- Added inline SVG favicon in `index.html` and `id`/`name` attributes on the search input.
+- Added `.github/workflows/deploy.yml` for automatic Vite build & GitHub Pages deployment.
+
 ## [1.0.0] - 2026-12-01
 
 ### Added
