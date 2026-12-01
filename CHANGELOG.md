@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.2] - 2026-12-01
+
+### Added
+- Added 6 new parking spots around **Sehriyo School** (Olmazor district, Ziyo St / Beruniy metro) and **InterContinental Tashkent** (Yunusabad district, Shahrisabz St) in `src/data/parkings.json`.
+- Added Sehriyo School and InterContinental Tashkent to `src/data/landmarks.json` for instant search.
+
 ## [1.0.1] - 2026-12-01
 
 ### Fixed

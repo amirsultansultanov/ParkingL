@@ -142,5 +142,23 @@
     "address": "Малая кольцевая, набережная Анхор",
     "lat": 41.3264,
     "lng": 69.2715
+  },
+  {
+    "id": "lm-sehriyo",
+    "name": "Школа Сехриё (Sehriyo)",
+    "category": "Образование",
+    "district": "Алмазарский район",
+    "address": "ул. Зиё, 5",
+    "lat": 41.3534,
+    "lng": 69.2156
+  },
+  {
+    "id": "lm-intercontinental",
+    "name": "Отель InterContinental Tashkent",
+    "category": "Отель",
+    "district": "Юнусабадский район",
+    "address": "ул. Шахрисабз, 2",
+    "lat": 41.3151,
+    "lng": 69.2826
   }
 ]
